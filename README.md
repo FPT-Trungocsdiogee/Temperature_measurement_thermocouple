@@ -5,3 +5,10 @@ This project is part of the course "Measurement techniques". In this course proj
 - K-type thermocouple input
 - 16x2 Display for measurement results
 - Op-amp amplifiers
+# Notes
+The source codes and PCB can be found as follows
+| Branch    | Purpose                  |
+|-----------|---------------------------|
+| `master`    | Introduction to project    |
+| `code`     | Store project codes       |
+| `pcb` | Store project PCBs       |
